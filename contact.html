@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Contact Us – Service Inquiry</title>
+</head>
+<body>   
+    <h1>Service Inquiry Form</h1> 
+    <form>
+            <img src = "DulloLogo1.png" alt="Company Logo" width="150"><br>
+
+            <lable face = "FullName" size = "3.5"> FullName: </lable><br>
+            <input type = "text" 
+            name = "fullname" 
+            placeholder = "Enter your full name"
+            required> <br> <br>
+            
+            <lable face = "tel" size = "3.5"> Enter #: </lable><br>
+            <input type = "tel" 
+            name = "Phone-no." 
+            placeholder = "123-456-7890" 
+            pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+            title="Use format: 123-456-7890"
+            required> <br> <br>
+
+            <lable face = "email" size = "3.5"> Email: </lable><br>
+            <input type = "email" 
+            name = "email" 
+            placeholder = "Name@gmail.com" 
+            required> <br> <br>
+
+            <lable face = "serviceDate" size = "3.5"> Date: </lable><br>
+            <input  type="date" 
+            name="serviceDate"
+           
+            required> <br> <br>
+
+        
+            <button type="submit">Send Inquiry</button>
+
+    
+    </form>
+    
+</body>
+</html>
